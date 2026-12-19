@@ -33,7 +33,7 @@ while True :
         print ("please enter a lowercase letter in your password :")
     if not character :
         print ("please enter a character in your password :")
-    if (len(password)>=8 and letter and number and not space and majuscule and miniscule and character):
+    if (len(password)>=8 and letter and number and not space and upper_case and lower_case and character):
         print ("great you finaly end your password _-_")
         break
 
