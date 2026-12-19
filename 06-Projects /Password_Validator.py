@@ -4,35 +4,35 @@ while True :
     space = False
     character = False
     number = False
-    majuscule = False
-    miniscule = False
+    upper_case = False
+    lower_case = False
     for char in password :
+        if char.isspace():
+            space = True
         if char.isalpha():
-            letter =True
+            letter = True
         if char.isdigit():
-            number =True
+            number = True
         if not char.isalnum() and not char.isspace():
             character = True
         if char.isupper():
-            majuscule =True
+            upper_case = True
         if char.islower() :
-            miniscule =True
-        else :
-            character =True
+            lower_case = True
     if len(password)<8 :
-        print("pleas rewright your password_-_")
+        print("password must be at least 8 characters long. Please try again.")
     if not letter :
         print ("please enter a leter in your password :")
     if not number :
-        print("pleas enter a number in your password :")
+        print("please enter a number in your password :")
     if space :
-        print ("pleas enter a space in your password :")
-    if not majuscule :
-        print("pleas enter a majuscule in your password ")
-    if not miniscule :
-        print ("pleas enter a miniscule in your password :")
+        print ("please do not use spaces in your password :")
+    if not upper_case :
+        print("please enter an uppercase letter in your password ")
+    if not lower_case :
+        print ("please enter a lowercase letter in your password :")
     if not character :
-        print ("pleas enter a character in your password :")
+        print ("please enter a character in your password :")
     if (len(password)>=8 and letter and number and not space and majuscule and miniscule and character):
         print ("great you finaly end your password _-_")
         break
